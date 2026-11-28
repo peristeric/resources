@@ -16,7 +16,7 @@ That's it. No folders to open, no Java commands to remember.
 2. Open Termux, paste this and press Enter:
 
    ```
-   curl -fsSL https://raw.githubusercontent.com/boxgums/resources/main/paper.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/peristeric/resources/main/paper.sh | bash
    ```
 
 3. Follow the questions on screen (every question has a sensible default, so you can mostly just press Enter).
